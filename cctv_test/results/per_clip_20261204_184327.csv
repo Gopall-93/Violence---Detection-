@@ -1,0 +1,11 @@
+clip,label,duration,fps,person_detected,yolo_checks,bypassed_pct,windows,probs,max_prob,alert,alert_t,model_only_prob
+fight\fi001.mp4,fight,2.12,25.0,True,6,0.0,1,1.000,0.9995,True,1.92,0.999
+fight\fi002.mp4,fight,2.52,25.0,True,6,0.0,1,0.998,0.9976,True,2.0,0.9979
+fight\fi003.mp4,fight,2.4,25.0,True,6,0.0,1,0.997,0.9973,True,2.0,0.9972
+fight\fi004.mp4,fight,3.12,25.0,True,8,0.0,2,1.000 1.000,0.9999,True,2.0,0.9998
+fight\fi005.mp4,fight,2.9,20.0,True,7,0.0,2,1.000 1.000,0.9998,True,2.0,0.9998
+noFight\nofi001.mp4,noFight,3.12,25.0,True,8,0.0,2,0.252 0.432,0.4318,False,,0.3743
+noFight\nofi002.mp4,noFight,3.4,25.0,True,8,0.0,2,0.120 0.245,0.2455,False,,0.3815
+noFight\nofi003.mp4,noFight,2.4,25.0,True,6,0.0,1,0.635,0.6346,False,,0.9104
+noFight\nofi004.mp4,noFight,2.0,25.0,False,5,100.0,0,,0.0,False,,0.9476
+noFight\nofi005.mp4,noFight,2.0,25.0,True,5,0.0,1,0.054,0.0545,False,,0.1488

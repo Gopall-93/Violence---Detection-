@@ -1,0 +1,22 @@
+======================================================================================================================
+CCTV evaluation — Surveillance Camera Fight Dataset (held-out, not RWF-2000)
+clips: 300 (150 fight / 150 non-fight)   device: cuda   time: 72s
+======================================================================================================================
+Live system: ALERT raised              acc  85.7%  prec  87.4%  recall  83.3%  F1  85.3%  false-alarm  12.0%   [TP 125 FP 18 TN 132 FN 25]
+Live system: any window >= 0.50        acc  82.7%  prec  77.2%  recall  92.7%  F1  84.2%  false-alarm  27.3%   [TP 139 FP 41 TN 109 FN 11]
+X3D only (no YOLO gate) >= 0.50        acc  80.7%  prec  72.8%  recall  98.0%  F1  83.5%  false-alarm  36.7%   [TP 147 FP 55 TN 95 FN 3]
+ROC-AUC  live max score: 0.914    X3D only: 0.949
+YOLO gate missed people in 7/150 fight clips (X3D never ran on them)
+Avg frames bypassed by gate: fight 8.0%   non-fight 23.0%
+
+Threshold sweep on live max score (what a sensitivity slider would do):
+    thr     acc    prec  recall      F1  false-alarm
+   0.20   77.0%   69.8%   95.3%   80.6%        41.3%
+   0.30   79.0%   72.1%   94.7%   81.8%        36.7%
+   0.40   80.7%   74.2%   94.0%   82.9%        32.7%
+   0.50   82.7%   77.2%   92.7%   84.2%        27.3%
+   0.60   84.3%   80.1%   91.3%   85.4%        22.7%
+   0.70   85.7%   82.8%   90.0%   86.3%        18.7%
+   0.85   85.7%   87.4%   83.3%   85.3%        12.0%
+
+Per-clip results: d:\FYP\cctv_test\results\per_clip_20261204_184447.csv

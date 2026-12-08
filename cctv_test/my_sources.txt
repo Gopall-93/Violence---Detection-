@@ -1,0 +1,8 @@
+# Extra sources for run_cctv_gui.py — one per line:
+#     Label | url-or-path
+# Supported: HLS (.m3u8), RTSP (rtsp://...), HTTP MJPEG/MP4, local video files.
+# Only use cameras whose owners publish them for public viewing.
+#
+# Examples:
+# Caltrans Torrance Crenshaw | https://wzmedia.dot.ca.gov/D7/CCTV-220.stream/playlist.m3u8
+# Fight clip fi001 (looped)  | D:\FYP\cctv_test\data\fight-detection-surv-dataset-master\fight\fi001.mp4

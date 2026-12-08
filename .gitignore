@@ -1,0 +1,22 @@
+# Python environment / install files
+.venv/
+.wheels/
+.piptmp/
+__pycache__/
+*.pyc
+
+# Run outputs (webcam recordings, alert snapshots) - personal data
+outputs/
+cctv_test/sessions/
+cctv_test/detections/
+
+# Downloaded third-party dataset (evaluate_dataset.py downloads it again)
+cctv_test/data/
+
+# Original weights as delivered (extracted zip folders); models/ holds the loadable copies
+original_weights/
+
+# Misc
+*.log
+.vscode/
+.idea/

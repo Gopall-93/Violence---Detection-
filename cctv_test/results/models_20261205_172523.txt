@@ -1,0 +1,15 @@
+================================================================================================================
+Model comparison — CCTV Fight Dataset, HELD-OUT split (240 clips, 120 fight / 120 non-fight)   device: cuda
+================================================================================================================
+AGCN with YOLOv8n-pose: no person found in 12 clips (scored 0 = non-violent)
+AGCN with YOLOv8s-pose: no person found in 14 clips (scored 0 = non-violent)
+
+model                                       AUC     acc    prec  recall      F1  false-alarm  (threshold 0.50)   best-acc thr
+X3D-M RWF                                 0.948   80.8%   73.1%   97.5%   83.6%        35.8%    86.2% @ 0.75
+X3D-M RWF+RLVS                            0.957   85.8%   93.0%   77.5%   84.5%         5.8%    90.8% @ 0.20
+AGCN bone (YOLOv8n-pose)                  0.795   69.6%   77.6%   55.0%   64.4%        15.8%    72.9% @ 0.35
+AGCN bone (YOLOv8s-pose)                  0.822   76.7%   85.6%   64.2%   73.3%        10.8%    77.9% @ 0.25
+Ensemble X3D-M RWF + AGCN-n               0.908   82.5%   83.1%   81.7%   82.4%        16.7%    82.5% @ 0.50
+Ensemble X3D-M RWF+RLVS + AGCN-n          0.930   85.4%   93.8%   75.8%   83.9%         5.0%    85.4% @ 0.50
+Ensemble X3D-M RWF + AGCN-s               0.924   82.9%   82.1%   84.2%   83.1%        18.3%    83.8% @ 0.45
+Ensemble X3D-M RWF+RLVS + AGCN-s          0.942   87.9%   95.0%   80.0%   86.9%         4.2%    88.8% @ 0.25

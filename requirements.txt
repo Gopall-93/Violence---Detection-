@@ -1,0 +1,8 @@
+# Install PyTorch separately with the CUDA/CPU build appropriate for your machine.
+# Then:
+pytorchvideo
+ultralytics
+opencv-python
+pillow
+matplotlib
+numpy
